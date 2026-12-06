@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"chuankou_task2_usart_1\startup_stm32f103xb.o"
+"chuankou_task2_usart_1\main.o"
+"chuankou_task2_usart_1\gpio.o"
+"chuankou_task2_usart_1\dma.o"
+"chuankou_task2_usart_1\usart.o"
+"chuankou_task2_usart_1\stm32f1xx_it.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_msp.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_gpio_ex.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_uart.o"
+"chuankou_task2_usart_1\stm32f1xx_hal.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_rcc.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_rcc_ex.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_gpio.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_dma.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_cortex.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_pwr.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_flash.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_flash_ex.o"
+"chuankou_task2_usart_1\stm32f1xx_hal_exti.o"
+"chuankou_task2_usart_1\system_stm32f1xx.o"
+--strict --scatter "ChuanKou_Task2_USART_1\ChuanKou_Task2_USART_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ChuanKou_Task2_USART_1.map" -o ChuanKou_Task2_USART_1\ChuanKou_Task2_USART_1.axf
