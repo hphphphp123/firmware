@@ -184,7 +184,7 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 			if(rx_done1==1)
 			{
 				rx_done2=1;
-				cur[num]='\0';\
+				cur[num]='\0';
 				num=0;
 				cur=rx_buf1;
 			}

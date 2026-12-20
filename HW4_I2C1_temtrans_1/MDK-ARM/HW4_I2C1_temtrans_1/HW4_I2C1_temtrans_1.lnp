@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"hw4_i2c1_temtrans_1\startup_stm32f103xb.o"
+"hw4_i2c1_temtrans_1\main.o"
+"hw4_i2c1_temtrans_1\gpio.o"
+"hw4_i2c1_temtrans_1\i2c.o"
+"hw4_i2c1_temtrans_1\usart.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_it.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_msp.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_gpio_ex.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_i2c.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_rcc.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_rcc_ex.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_gpio.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_dma.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_cortex.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_pwr.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_flash.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_flash_ex.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_exti.o"
+"hw4_i2c1_temtrans_1\stm32f1xx_hal_uart.o"
+"hw4_i2c1_temtrans_1\system_stm32f1xx.o"
+--strict --scatter "HW4_I2C1_temtrans_1\HW4_I2C1_temtrans_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "HW4_I2C1_temtrans_1.map" -o HW4_I2C1_temtrans_1\HW4_I2C1_temtrans_1.axf

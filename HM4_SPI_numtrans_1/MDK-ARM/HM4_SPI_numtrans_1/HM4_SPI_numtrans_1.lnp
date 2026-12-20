@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"hm4_spi_numtrans_1\startup_stm32f103xb.o"
+"hm4_spi_numtrans_1\main.o"
+"hm4_spi_numtrans_1\gpio.o"
+"hm4_spi_numtrans_1\spi.o"
+"hm4_spi_numtrans_1\usart.o"
+"hm4_spi_numtrans_1\stm32f1xx_it.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_msp.o"
+"hm4_spi_numtrans_1\w25qx.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_gpio_ex.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_spi.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_rcc.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_rcc_ex.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_gpio.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_dma.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_cortex.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_pwr.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_flash.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_flash_ex.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_exti.o"
+"hm4_spi_numtrans_1\stm32f1xx_hal_uart.o"
+"hm4_spi_numtrans_1\system_stm32f1xx.o"
+--strict --scatter "HM4_SPI_numtrans_1\HM4_SPI_numtrans_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "HM4_SPI_numtrans_1.map" -o HM4_SPI_numtrans_1\HM4_SPI_numtrans_1.axf
